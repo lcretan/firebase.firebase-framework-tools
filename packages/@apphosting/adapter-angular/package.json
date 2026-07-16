@@ -66,16 +66,16 @@
   "devDependencies": {
     "@angular-devkit/architect": "~0.1702.0",
     "@angular-devkit/core": "~17.2.0",
-    "@angular/core": "~17.2.0",
+    "@angular/core": "~20.3.25",
     "@types/fs-extra": "*",
     "@types/mocha": "*",
     "@types/tmp": "*",
     "mocha": "*",
     "semver": "*",
-    "tmp": "*",
+    "tmp": "^0.2.7",
     "ts-mocha": "*",
     "ts-node": "*",
     "typescript": "*",
-    "verdaccio": "^5.30.3"
+    "verdaccio": "^6.8.0"
   }
 }
